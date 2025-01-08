@@ -5,7 +5,7 @@ en ligne de commande : mysql -p puis entrer le mot de passe root. Vous entrer da
 GRANT ALL PRIVILEGES ON . TO 'username'@'localhost' IDENTIFIED BY ‘123’; flush privileges ; Le 123 représente le mot de passe.
 Création du projet symfony
 
-symfony new nom_projet --full. Vous devez modifier le nom_projet
+symfony new --webapp my_project. Vous devez modifier le my_projet
 Lien avec la BD
 
 Modification du fichier .env (à la racine) :
