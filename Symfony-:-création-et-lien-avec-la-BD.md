@@ -2,7 +2,7 @@ Mise en place de la base de données
 
 en ligne de commande : mysql -p puis entrer le mot de passe root. Vous entrer dans le terminal Maria DB Entrer la commande suivante en modifiant les éléments suivants
 
-GRANT ALL PRIVILEGES ON . TO 'username'@'localhost' IDENTIFIED BY ‘123’; flush privileges ; Le 123 représnete le mot de passe.
+GRANT ALL PRIVILEGES ON . TO 'username'@'localhost' IDENTIFIED BY ‘123’; flush privileges ; Le 123 représente le mot de passe.
 Création du projet symfony
 
 symfony new nom_projet --full. Vous devez modifier le nom_projet
